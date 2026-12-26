@@ -2855,3 +2855,4 @@ name: RandoStarr/prsnl-ai-contentfarmblock
 *://*.heise.de/en/*
 *://*.5050politics.com/*
 *://*.pressureoftruth.com/*
+*://*.tietoarc.com/*
