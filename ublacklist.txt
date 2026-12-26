@@ -2859,3 +2859,7 @@ name: RandoStarr/prsnl-ai-contentfarmblock
 host $= ".ai"
 @host $= ".co.ai"
 @host $= ".gov.ai"
+*://*.pano.news/*
+*://*.spindetector.com/*
+*://*.sincethen.news/*
+*://*.slantwise.news/*
