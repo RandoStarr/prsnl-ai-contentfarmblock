@@ -2863,3 +2863,4 @@ host $= ".ai"
 *://*.spindetector.com/*
 *://*.sincethen.news/*
 *://*.slantwise.news/*
+*://*.philosophizemeapp.com/*
