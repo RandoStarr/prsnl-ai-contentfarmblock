@@ -2856,3 +2856,6 @@ name: RandoStarr/prsnl-ai-contentfarmblock
 *://*.5050politics.com/*
 *://*.pressureoftruth.com/*
 *://*.tietoarc.com/*
+host $= ".ai"
+@host $= ".co.ai"
+@host $= ".gov.ai"
