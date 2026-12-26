@@ -2853,3 +2853,4 @@ name: RandoStarr/prsnl-ai-contentfarmblock
 *://*.realpython.com/*
 *://*.geeky-gadgets.com/*
 *://*.heise.de/en/*
+*://*.5050politics.com/*
