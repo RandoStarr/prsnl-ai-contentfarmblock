@@ -2869,3 +2869,4 @@ host $= ".ai"
 *://*.searchengines.net/*
 *://*.ripplix.io
 *://*.thewriter.com/*
+*://*.https://pasqualepillitteri.it/*
