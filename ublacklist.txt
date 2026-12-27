@@ -2864,3 +2864,5 @@ host $= ".ai"
 *://*.sincethen.news/*
 *://*.slantwise.news/*
 *://*.philosophizemeapp.com/*
+*://*.airankchecker.net/*
+*://*.qck.co/*
