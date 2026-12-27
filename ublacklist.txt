@@ -2867,9 +2867,11 @@ host $= ".ai"
 *://*.airankchecker.net/*
 *://*.qck.co/*
 *://*.searchengines.net/*
-*://*.ripplix.io
+*://*.ripplix.io/*
 *://*.thewriter.com/*
 *://*.pasqualepillitteri.it/*
 *://*.patharoundtheworld.com/*
 url =~ /\bseo\b/   
 *://*.usehardal.com/*
+*://*.stealwhatworks.com/*
+*://*.superchargebrowser.com/*
