@@ -2869,7 +2869,7 @@ host $= ".ai"
 *://*.searchengines.net/*
 *://*.ripplix.io
 *://*.thewriter.com/*
-*://*.https://pasqualepillitteri.it/*
+*://*.pasqualepillitteri.it/*
 *://*.patharoundtheworld.com/*
 url =~ /\bseo\b/   
 *://*.usehardal.com/*
