@@ -2867,3 +2867,4 @@ host $= ".ai"
 *://*.airankchecker.net/*
 *://*.qck.co/*
 *://*.searchengines.net/*
+*://*.ripplix.io
