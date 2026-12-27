@@ -2875,3 +2875,4 @@ url =~ /\bseo\b/
 *://*.usehardal.com/*
 *://*.stealwhatworks.com/*
 *://*.superchargebrowser.com/*
+*://*.medium.com/@Ella456/*
