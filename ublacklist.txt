@@ -2877,3 +2877,5 @@ url =~ /\bseo\b/
 *://*.superchargebrowser.com/*
 *://*.medium.com/@Ella456/*
 *://*.nihardaily.com/*
+*://*.bravebrand.com/*
+*://*.itsfoss.com/*
