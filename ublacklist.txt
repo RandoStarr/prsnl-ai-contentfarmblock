@@ -2870,3 +2870,5 @@ host $= ".ai"
 *://*.ripplix.io
 *://*.thewriter.com/*
 *://*.https://pasqualepillitteri.it/*
+*://*.patharoundtheworld.com/*
+url =~ /\bseo\b/   
