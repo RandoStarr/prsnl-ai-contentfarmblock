@@ -2876,3 +2876,4 @@ url =~ /\bseo\b/
 *://*.stealwhatworks.com/*
 *://*.superchargebrowser.com/*
 *://*.medium.com/@Ella456/*
+*://*.nihardaily.com/*
