@@ -2880,3 +2880,4 @@ url =~ /\bseo\b/
 *://*.bravebrand.com/*
 *://*.itsfoss.com/*
 *://*.ofzenandcomputing.com/*
+url =~ /[/\-]seo[/-]/i   
