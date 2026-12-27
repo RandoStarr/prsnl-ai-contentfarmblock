@@ -2866,3 +2866,4 @@ host $= ".ai"
 *://*.philosophizemeapp.com/*
 *://*.airankchecker.net/*
 *://*.qck.co/*
+*://*.searchengines.net/*
