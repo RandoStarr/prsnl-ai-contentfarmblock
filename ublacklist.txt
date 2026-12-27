@@ -2879,3 +2879,4 @@ url =~ /\bseo\b/
 *://*.nihardaily.com/*
 *://*.bravebrand.com/*
 *://*.itsfoss.com/*
+*://*.ofzenandcomputing.com/*
